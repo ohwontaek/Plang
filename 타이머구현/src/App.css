@@ -1,0 +1,75 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(160deg, #f5f7ff, #e8edf9);
+}
+
+.container {
+  width: min(420px, 92vw);
+  padding: 24px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 14px 35px rgba(28, 48, 99, 0.15);
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 24px;
+}
+
+.status {
+  margin: 0 0 16px;
+  color: #3c4b6b;
+}
+
+.time {
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.goal-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.goal-area input {
+  width: 110px;
+  padding: 7px 10px;
+  border: 1px solid #b8c4e0;
+  border-radius: 8px;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #fff;
+  background: #2e5ae5;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.alert {
+  margin-top: 16px;
+  color: #c0392b;
+  font-weight: 700;
+}
